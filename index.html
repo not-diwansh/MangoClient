@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MangoClient - The Ultimate Minecraft Experience</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --yellow: #FFC107;
+    --dark: #121212;
+    --black: #000000;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--dark);
+    color: var(--white);
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--yellow);
+}
+
+.nav-links a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: var(--white);
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--yellow);
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #1e1e1e, #000);
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-content {
+    text-align: center;
+    margin: auto;
+    max-width: 750px;
+    animation: fadeIn 1.2s ease;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    font-weight: 800;
+    color: var(--yellow);
+}
+
+.hero h2 {
+    margin: 15px 0;
+    font-weight: 600;
+}
+
+.hero p {
+    margin-bottom: 35px;
+    color: #cccccc;
+}
+
+/* BUTTONS */
+.btn {
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+.primary {
+    background: var(--yellow);
+    color: var(--black);
+}
+
+.primary:hover {
+    box-shadow: 0 0 20px var(--yellow);
+}
+
+.outline {
+    border: 2px solid var(--yellow);
+    color: var(--yellow);
+    background: transparent;
+}
+
+.outline:hover {
+    background: var(--yellow);
+    color: var(--black);
+}
+
+/* FEATURES */
+.features {
+    padding: 100px 10%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 60px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px var(--yellow);
+}
+
+.icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+/* DOWNLOAD SECTION */
+.download {
+    padding: 100px 20px;
+    text-align: center;
+    background: #0e0e0e;
+}
+
+.download-buttons {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* FOOTER */
+.footer {
+    background: #0a0a0a;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer p {
+    color: #888;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <nav class="navbar">
+        <div class="logo">MangoClient</div>
+        <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#download">Download</a>
+        </div>
+    </nav>
+
+    <div class="hero-content">
+        <h1>MangoClient</h1>
+        <h2>The Ultimate Minecraft Experience</h2>
+        <p>High performance, customizable, and built for competitive gameplay.</p>
+    </div>
+</header>
+
+<section id="features" class="features">
+    <h2 class="section-title">Powerful Features</h2>
+
+    <div class="feature-grid">
+        <div class="card">
+            <div class="icon">⚡</div>
+            <h3>High Performance</h3>
+            <p>Optimized and undetectable hacks</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🛡️</div>
+            <h3>Advanced Hacks</h3>
+            <p>Wide variety of powerful hacks along with dupes.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎨</div>
+            <h3>Modern UI</h3>
+            <p>Clean mango-themed interface.</p>
+        </div>
+    </div>
+</section>
+
+<section id="download" class="download">
+    <h2>Download MangoClient</h2>
+    <p>Latest Version: v1.0.0</p>
+
+    <div class="download-buttons">
+        <!-- Discord Button -->
+        <a href="https://discord.gg/RM42A4PJ" target="_blank" class="btn outline">
+            💬 Join Discord
+        </a>
+
+        <!-- Download Button -->
+        <a href="https://www.mediafire.com/file/c9thr2pkbpr5ej8/Mango+Client+v1.jar/file" download class="btn primary">
+            ⬇ Download Now
+        </a>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 MangoClient. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
